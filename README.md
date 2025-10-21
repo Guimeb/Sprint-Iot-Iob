@@ -137,6 +137,7 @@ O video se encontra dentro desta pasta IOT & IOB.mp4
 
 ---
 
+
 ## 💡 Observações
 
 - Certifique-se de ter o **Python 3.8+** e o **Node.js 18+** instalados.  
@@ -144,3 +145,4 @@ O video se encontra dentro desta pasta IOT & IOB.mp4
   - Permissões de câmera no dispositivo;
   - Caminho correto dos arquivos `face_model.yml` e `labels.npy`;
   - IP da API configurado no aplicativo.
+- Video de demonstração https://youtu.be/vB3eE-NPX34
